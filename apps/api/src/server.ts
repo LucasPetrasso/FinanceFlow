@@ -20,7 +20,7 @@ app.get('/api/health', (req, res) => {
   });
 });
 
-app.get('/apo/health/db', async (req, res) => {
+app.get('/api/health/db', async (req, res) => {
   try {
     await prisma.$queryRaw`SELECT 1`;
 
